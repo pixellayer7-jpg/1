@@ -4,6 +4,21 @@
  */
 export const changelogEntries = [
   {
+    version: '2.1.25',
+    date: '2026-10-17',
+    product: 'landing',
+    titleEn: 'Contact, hero, and walkthrough covered',
+    titleZh: '联系表单、首屏与走查补齐测试',
+    highlightsEn: [
+      'Tests for the contact form (handoff, mailto, Formspree, lead API), mobile nav, and copy-path reset',
+      'Line coverage 87% → 98%; gates raised to match. Calculator v2.7.12 covers CRM and the client portal',
+    ],
+    highlightsZh: [
+      '补上联系表单（交接、mailto、Formspree、询盘 API）、移动端导航和复制路径复位的测试',
+      '行覆盖率 87% → 98%，门槛同步提高。计算器 v2.7.12 补齐 CRM 与客户门户',
+    ],
+  },
+  {
     version: '2.1.24',
     date: '2026-10-13',
     product: 'landing',
