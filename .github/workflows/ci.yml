@@ -1,4 +1,4 @@
-# Runs format, tests, and build on push/PR, plus Playwright e2e on the production build
+# Runs format, lint, tests, and build on push/PR, plus Playwright e2e on the production build
 name: CI
 
 on:
@@ -18,6 +18,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run format:check
+      - run: npm run lint
       - run: npm run test:coverage
       - if: ${{ !cancelled() && hashFiles('coverage/coverage-summary.json') != '' }}
         run: node scripts/coverage-summary.mjs

@@ -3,7 +3,7 @@
  * Regenerate pricingPreview.js from project-estimator/src/data/pricing.js
  * Run from client-landing: node scripts/sync-pricing.mjs
  */
-import { readFileSync, writeFileSync } from 'node:fs'
+import { writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 

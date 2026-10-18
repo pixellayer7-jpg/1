@@ -1,7 +1,7 @@
 # PixelLayer L.L.C — React Landing Page
 
 > **Portfolio highlight** · [My GitHub](https://github.com/pixellayer7-jpg) · **Live demo:** [Marketing landing](https://pixellayer7-jpg.github.io/1/)  
-> React 19 · Vite 8 · Vitest 5 · Playwright · Responsive · Bilingual (EN/中文) · Formspree · GitHub Actions CI  
+> React 19 · Vite 8 · Vitest 5 · Playwright · ESLint 10 · Responsive · Bilingual (EN/中文) · Formspree · GitHub Actions CI  
 > _(Repo name on GitHub: [`1`](https://github.com/pixellayer7-jpg/1))_
 
 A simple, professional landing page for **PixelLayer L.L.C**, built with **React** and **Vite**. Frontend & web development for startups and small businesses.
@@ -58,6 +58,7 @@ A simple, professional landing page for **PixelLayer L.L.C**, built with **React
 - [Vite](https://vitejs.dev/) 8 (Node 22.13+)
 - [Vitest](https://vitest.dev/) 5 + jsdom 29 + Testing Library
 - [Playwright](https://playwright.dev/) e2e on the production build (Chromium, in CI), plus [axe-core](https://github.com/dequelabs/axe-core) WCAG 2.1 AA scans that fail on serious or critical issues
+- [ESLint](https://eslint.org/) 10 with React Hooks and `@eslint-react`, same flat config as the calculator
 - Plain CSS (no UI framework)
 
 ## Quick Start
@@ -75,9 +76,10 @@ npm run build
 # Preview production build
 npm run preview
 
-# Format (Prettier)
+# Format (Prettier) and lint (ESLint)
 npm run format
 npm run format:check
+npm run lint
 
 # Unit tests (Vitest) and browser e2e (Playwright; first run: npx playwright install chromium)
 npm test

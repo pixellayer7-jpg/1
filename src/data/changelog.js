@@ -4,6 +4,21 @@
  */
 export const changelogEntries = [
   {
+    version: '2.1.26',
+    date: '2026-10-18',
+    product: 'landing',
+    titleEn: 'ESLint 10 on the landing site',
+    titleZh: '主站接入 ESLint 10',
+    highlightsEn: [
+      'Same flat config as the calculator: React Hooks, @eslint-react, Prettier. CI fails on a lint error',
+      'Removed an unused import the new check caught in the pricing sync script',
+    ],
+    highlightsZh: [
+      '与计算器同一套扁平配置：React Hooks、@eslint-react、Prettier。出现 lint 错误即 CI 失败',
+      '新检查发现并删掉了价格同步脚本里一处未使用的导入',
+    ],
+  },
+  {
     version: '2.1.25',
     date: '2026-10-17',
     product: 'landing',
