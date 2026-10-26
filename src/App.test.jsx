@@ -43,10 +43,10 @@ describe('App', () => {
     expect(
       screen.getByRole('heading', { name: /^Changelog$/ })
     ).toBeInTheDocument()
-    expect(screen.getByText(/^v2\.1\.26$/)).toBeInTheDocument()
+    expect(screen.getByText(/^v2\.1\.27$/)).toBeInTheDocument()
     expect(
       screen.getByRole('heading', {
-        name: /ESLint 10 on the landing site/,
+        name: /Live stats figures covered/,
       })
     ).toBeInTheDocument()
   })

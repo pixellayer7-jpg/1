@@ -4,6 +4,21 @@
  */
 export const changelogEntries = [
   {
+    version: '2.1.27',
+    date: '2026-10-25',
+    product: 'landing',
+    titleEn: 'Live stats figures covered',
+    titleZh: '数据一览补齐测试',
+    highlightsEn: [
+      'Stats: English and Chinese figures, a live saved-quote count, a failed request, and a response that arrives after unmount',
+      'Line coverage 98% → 99%; gates raised to match. Calculator v2.7.15 covers the form and contact handoff',
+    ],
+    highlightsZh: [
+      '数据一览：中英文数字、线上已保存估算、请求失败，以及卸载后才返回的响应',
+      '行覆盖率 98% → 99%，门槛同步提高。计算器 v2.7.15 补齐表单与联系交接',
+    ],
+  },
+  {
     version: '2.1.26',
     date: '2026-10-18',
     product: 'landing',

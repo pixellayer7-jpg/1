@@ -118,7 +118,7 @@ export default defineConfig(({ mode }) => {
         exclude: ['src/**/*.test.{js,jsx}', 'src/test/**', 'src/main.jsx'],
         reporter: ['text-summary', 'json-summary', 'html'],
         // Floors at the current level so coverage can only go up.
-        thresholds: { lines: 98, statements: 97, branches: 92, functions: 96 },
+        thresholds: { lines: 99, statements: 98, branches: 93, functions: 100 },
       },
     },
   }
