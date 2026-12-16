@@ -75,6 +75,10 @@ export default function EcosystemStrip({ lang }) {
         <span className="ecosystem-sep" aria-hidden="true">
           ·
         </span>
+        <a href="#milestones">{isEn ? 'Milestones' : '里程碑'}</a>
+        <span className="ecosystem-sep" aria-hidden="true">
+          ·
+        </span>
         <a href="#changelog">{isEn ? 'Changelog' : '更新日志'}</a>
         <span className="ecosystem-sep" aria-hidden="true">
           ·

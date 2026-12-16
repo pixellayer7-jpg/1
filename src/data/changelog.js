@@ -4,6 +4,64 @@
  */
 export const changelogEntries = [
   {
+    version: '2.2.0',
+    date: '2026-12-16',
+    product: 'landing',
+    titleEn: 'Deep-linkable case study pages & milestones narrative',
+    titleZh: '可深链案例详情页与最近里程碑叙事',
+    highlightsEn: [
+      'Dedicated ?case=<id> reader view with architecture, trade-offs, verification evidence, print/PDF, and copyable share link (plus browser Back/Forward)',
+      'New #milestones narrative summarizing the Oct – Dec 2026 evolution across landing, calculator, and API with one-click copy summary',
+    ],
+    highlightsZh: [
+      '新增 ?case=<id> 独立案例阅读页，涵盖架构、技术权衡、验证证据、打印/PDF 与一键复制链接（支持浏览器前进/后退）',
+      '新增 #milestones 里程碑叙事区，梳理 2026 年 10–12 月主站、计算器与 API 演进，支持一键复制面试摘要',
+    ],
+  },
+  {
+    version: '2.9.0',
+    date: '2026-12-15',
+    product: 'calculator',
+    titleEn: 'Live-API client portal & PDF-ready proposal evidence',
+    titleZh: '客户门户线上 API 回填与 PDF 就绪提案证据',
+    highlightsEn: [
+      'v2.9.0: ?portal=quote&ref=<uuid> (or load=) hydrates saved quotes from estimator-api when VITE_QUOTE_API_URL is set, with URL/local fallback',
+      'v2.8.0: one-click Download PDF evidence saves print-ready proposal + deposit invoice HTML files without popups',
+    ],
+    highlightsZh: [
+      'v2.9.0：配置 VITE_QUOTE_API_URL 后，?portal=quote&ref=<uuid>（或 load=）从 estimator-api 拉取已保存报价，失败自动回退链接/本地参数',
+      'v2.8.0：一键下载 PDF 就绪证据包，直接导出提案 + 定金发票可打印 HTML，无需弹窗',
+    ],
+  },
+  {
+    version: '2.9.0',
+    date: '2026-12-14',
+    product: 'api',
+    titleEn: 'Optional CRM change notifications',
+    titleZh: '可选 CRM 变更通知',
+    highlightsEn: [
+      'Non-blocking Formspree webhook or Resend email on lead.created, quote.patch, and lead.patch; /health exposes notifyConfigured',
+    ],
+    highlightsZh: [
+      '线索创建及报价/线索更新时异步发送 Formspree Webhook 或 Resend 邮件；/health 返回 notifyConfigured',
+    ],
+  },
+  {
+    version: '2.8.0',
+    date: '2026-12-05',
+    product: 'stack',
+    titleEn: 'Postgres dual-driver, RBAC, audit log & full CRM',
+    titleZh: 'Postgres 双驱动、RBAC、审计日志与完整 CRM',
+    highlightsEn: [
+      'API v2.0–v2.8: optional DATABASE_URL PostgreSQL, multi-token roles (admin/crm/readonly via /me), audit log, notes, filter/search/pagination, Bearer CSV/JSON export, and stats series',
+      'Calculator v2.7.19–v2.7.27: matching CRM filters, search, inline notes, live export, Audit tab, day/week charts, readonly role UI, and empty/error/Retry states',
+    ],
+    highlightsZh: [
+      'API v2.0–v2.8：可选 DATABASE_URL PostgreSQL、多令牌角色（admin/crm/readonly，经 /me）、审计日志、备注、筛选/搜索/分页、Bearer CSV/JSON 导出与趋势统计',
+      '计算器 v2.7.19–v2.7.27：配套 CRM 筛选、搜索、行内备注、线上导出、审计页、按日/周图表、只读角色界面与空态/错误/重试',
+    ],
+  },
+  {
     version: '2.1.27',
     date: '2026-10-25',
     product: 'landing',

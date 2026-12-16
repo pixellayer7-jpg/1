@@ -15,6 +15,7 @@ describe('landingSection', () => {
     expect(normalizeLandingSection('walkthrough')).toBe('walkthrough')
     expect(normalizeLandingSection('#changelog')).toBe('changelog')
     expect(normalizeLandingSection('cases')).toBe('cases')
+    expect(normalizeLandingSection('milestones')).toBe('milestones')
     expect(normalizeLandingSection('nope')).toBeNull()
     expect(LANDING_SECTIONS).toContain('contact')
   })

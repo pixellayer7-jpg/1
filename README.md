@@ -40,6 +40,8 @@ A simple, professional landing page for **PixelLayer L.L.C**, built with **React
 - **CTA band** — Pre-contact conversion block before the form
 - **Commercial flow doc** — `docs/COMMERCIAL-FLOW.md` (discovery → quote → handoff → SOW)
 - **FAQ** — Common client questions before contact
+- **Case studies** — Summary cards at `#cases` (`?section=cases`) plus dedicated, deep-linkable `?case=<id>` detail pages with architecture, trade-offs, verification evidence, print/PDF, and copyable share links (browser Back/Forward supported)
+- **Recent milestones narrative** — Recruiter-oriented `#milestones` (`?section=milestones`) narrative covering Oct – Dec 2026 releases across landing, calculator, and API, with current version pins and one-click copy summary
 - **Changelog** — Bilingual release timeline for landing / calculator / API (`#changelog`)
 - **Interview walkthrough** — 5-minute demo path: landing → calculator → proposal → CRM → Rongen (`#walkthrough` or `?section=walkthrough`); links the [interview one-pager](https://github.com/pixellayer7-jpg/pixellayer7-jpg/blob/main/INTERVIEW-DEMO.md)
 - **SEO** — `robots.txt` + `sitemap.xml` with lang variants and crawlable `?section=` deep links

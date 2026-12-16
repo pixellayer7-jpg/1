@@ -43,6 +43,22 @@ test('language switch updates the page and persists across reloads', async ({
   )
 })
 
+test('?case=dashboard-ui opens the case study detail page and returns home', async ({
+  page,
+}) => {
+  await page.goto('/?case=dashboard-ui')
+  await expect(
+    page.getByRole('heading', {
+      level: 1,
+      name: 'Ops dashboard + optional quote CRM',
+    })
+  ).toBeVisible()
+  await page.getByRole('link', { name: /All case studies/ }).click()
+  await expect(
+    page.getByRole('heading', { name: 'Case studies', exact: true })
+  ).toBeVisible()
+})
+
 test('pricing cards deep-link into the calculator with type and lang', async ({
   page,
 }) => {

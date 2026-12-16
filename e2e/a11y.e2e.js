@@ -19,12 +19,14 @@ async function seriousViolations(page) {
 for (const [name, path] of [
   ['home (EN)', '/'],
   ['home (中文)', '/?lang=zh'],
+  ['case study (EN)', '/?case=dashboard-ui'],
+  ['case study (中文)', '/?case=dashboard-ui&lang=zh'],
 ]) {
   test(`no serious or critical WCAG 2.1 AA violations: ${name}`, async ({
     page,
   }) => {
     await page.goto(path)
-    await expect(page.locator('#contact')).toBeAttached()
+    await expect(page.locator('#main-content')).toBeAttached()
     expect(await seriousViolations(page)).toEqual([])
   })
 }

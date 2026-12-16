@@ -5,6 +5,7 @@ export const LANDING_SECTIONS = [
   'clients',
   'projects',
   'cases',
+  'milestones',
   'stack',
   'process',
   'walkthrough',

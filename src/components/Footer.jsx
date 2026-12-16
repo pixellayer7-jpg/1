@@ -25,6 +25,8 @@ export default function Footer({ lang }) {
           <a href="#pricing">{isEn ? 'Pricing' : '价格'}</a>
           <a href="#clients">{isEn ? 'Clients' : '客户'}</a>
           <a href="#projects">{isEn ? 'Work' : '作品'}</a>
+          <a href="#cases">{isEn ? 'Cases' : '案例'}</a>
+          <a href="#milestones">{isEn ? 'Milestones' : '里程碑'}</a>
           <a href="#process">{isEn ? 'Process' : '流程'}</a>
           <a href="#walkthrough">{isEn ? 'Walkthrough' : '走查'}</a>
           <a
