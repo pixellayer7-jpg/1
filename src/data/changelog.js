@@ -4,6 +4,53 @@
  */
 export const changelogEntries = [
   {
+    version: '2.3.0',
+    date: '2026-12-19',
+    product: 'landing',
+    titleEn: 'Pages can POST leads when the quote API is live',
+    titleZh: '报价 API 上线后主站可提交线索',
+    highlightsEn: [
+      'GitHub Pages builds read VITE_LEAD_API_URL (or VITE_QUOTE_API_URL) from Actions variables or secrets',
+      'The contact form keeps the zero-config mailto / Formspree path until that URL is set at build time',
+    ],
+    highlightsZh: [
+      'GitHub Pages 构建从 Actions 变量或密钥读取 VITE_LEAD_API_URL（或回退到 VITE_QUOTE_API_URL）',
+      '构建时未设置该地址前，联系表单继续走零配置的 mailto / Formspree 路径',
+    ],
+  },
+  {
+    version: '2.11.0',
+    date: '2026-12-19',
+    product: 'calculator',
+    titleEn: 'CRM stays interview-safe when the live API is wired',
+    titleZh: '接入线上 API 后 CRM 仍可面试演示',
+    highlightsEn: [
+      'Wired API without a saved token still opens the demo CRM; live mode is opt-in via token or ?live=1',
+      'Pages workflow accepts quote/lead API URLs as Actions variables or secrets',
+      'Calculator action aria-labels include the visible button text for WCAG name matching',
+    ],
+    highlightsZh: [
+      '已接入 API 但未保存令牌时，CRM 仍打开演示数据；线上模式需令牌或 ?live=1',
+      'Pages 工作流可用 Actions 变量或密钥配置报价/线索 API 地址',
+      '计算器操作按钮的无障碍名称包含可见文案',
+    ],
+  },
+  {
+    version: '2.11.0',
+    date: '2026-12-19',
+    product: 'api',
+    titleEn: 'Production-safe defaults for a public API deploy',
+    titleZh: '面向公开部署的生产安全默认值',
+    highlightsEn: [
+      'Production refuses to start without LIST_QUOTES_TOKEN or API_TOKENS; CORS defaults to the GitHub Pages origin',
+      'Render blueprint generates an admin token and documents ephemeral free-plan SQLite',
+    ],
+    highlightsZh: [
+      '生产环境缺少 LIST_QUOTES_TOKEN 或 API_TOKENS 时拒绝启动；CORS 默认限制为 GitHub Pages 源',
+      'Render 蓝图会生成管理员令牌，并说明免费档 SQLite 为临时存储',
+    ],
+  },
+  {
     version: '2.2.0',
     date: '2026-12-16',
     product: 'landing',

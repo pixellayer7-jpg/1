@@ -109,7 +109,7 @@ If you fork it for your own business, you can:
 
 - **Vercel**: Connect this repo → deploy. No extra config needed.
 - **Netlify**: Connect repo, build command `npm run build`, publish directory `dist`.
-- **GitHub Pages**: Use `base: './'` (already set in `vite.config.js`), then deploy the `dist` folder.
+- **GitHub Pages**: Use `base: './'` (already set in `vite.config.js`). Workflow [`.github/workflows/pages.yml`](./.github/workflows/pages.yml) builds and publishes `dist`. Optional Actions **variable or secret** `VITE_LEAD_API_URL` (falls back to `VITE_QUOTE_API_URL`) lets the contact form `POST` to estimator-api. Leave it unset until the API is live.
 
 ## About PixelLayer L.L.C
 

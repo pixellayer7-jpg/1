@@ -31,7 +31,7 @@ How prospects move from discovery to a signed proposal.
 
 ## 5. Optional: save estimate online + CRM
 
-- Deploy [estimator-api](https://github.com/pixellayer7-jpg/estimator-api) (Render + persistent disk)
+- Deploy [estimator-api](https://github.com/pixellayer7-jpg/estimator-api) (Render blueprint; free plan SQLite is ephemeral — add a disk or `DATABASE_URL` for durability)
 - Set `VITE_QUOTE_API_URL` on calculator build + CORS on API
 - Clients get shareable `?load=<uuid>` links
 - **v1.0 API:** `PATCH` quote status; admin panel at `?admin=1` on calculator (Bearer token)

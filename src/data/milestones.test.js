@@ -18,16 +18,16 @@ describe('milestones data', () => {
   it('builds an English plain-text summary', () => {
     const text = buildMilestonesSummaryText()
     expect(text).toMatch(/Recent Milestones/)
-    expect(text).toContain('Landing v2.2.0')
-    expect(text).toContain('Calculator v2.10.0')
-    expect(text).toContain('Quote API v2.10.0')
+    expect(text).toContain('Landing v2.3.0')
+    expect(text).toContain('Calculator v2.11.0')
+    expect(text).toContain('Quote API v2.11.0')
     expect(text).toContain('?section=milestones')
   })
 
   it('builds a Chinese plain-text summary', () => {
     const text = buildMilestonesSummaryText('zh')
     expect(text).toMatch(/最近里程碑叙事/)
-    expect(text).toContain('主站 v2.2.0')
+    expect(text).toContain('主站 v2.3.0')
     expect(text).toContain('?section=milestones&lang=zh')
   })
 })
