@@ -19,6 +19,36 @@ export const changelogEntries = [
     ],
   },
   {
+    version: '2.10.0',
+    date: '2026-12-18',
+    product: 'calculator',
+    titleEn: 'CRM project type + date-range filters',
+    titleZh: 'CRM 项目类型与日期区间筛选',
+    highlightsEn: [
+      'Quotes/leads: filter by project type and inclusive UTC from/to dates in demo and live API modes',
+      'Export passes the same filters; pairs with estimator-api v2.10 list/export query params',
+    ],
+    highlightsZh: [
+      '报价/线索：演示与线上模式均可按项目类型与含首尾的 UTC 起止日期筛选',
+      '导出沿用同一套筛选；对接 estimator-api v2.10 列表/导出查询参数',
+    ],
+  },
+  {
+    version: '2.10.0',
+    date: '2026-12-18',
+    product: 'api',
+    titleEn: 'List/export projectType + date-range filters',
+    titleZh: '列表/导出支持项目类型与日期区间',
+    highlightsEn: [
+      'GET quotes/leads and export endpoints accept projectType and inclusive UTC from/to (YYYY-MM-DD on createdAt)',
+      'Invalid type/range → 400; responses echo the active filters',
+    ],
+    highlightsZh: [
+      '报价/线索列表与导出支持 projectType 与含首尾的 UTC from/to（createdAt 的 YYYY-MM-DD）',
+      '非法类型或区间返回 400；响应回显当前筛选条件',
+    ],
+  },
+  {
     version: '2.9.0',
     date: '2026-12-15',
     product: 'calculator',

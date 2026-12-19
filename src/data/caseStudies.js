@@ -170,7 +170,7 @@ export const caseStudiesEn = [
     constraint:
       'API must stay optional for public demos; the admin screen must remain walkthrough-ready when secrets are unset, while supporting real multi-role auth in production.',
     delivery:
-      'Fastify REST API (v2.9) paired with the calculator CRM (?admin=1) featuring demo seed mode, search/filter/pagination, inline notes, stats series charts, audit tab, readonly UI, and Formspree/Resend notify.',
+      'Fastify REST API (v2.10) paired with the calculator CRM (?admin=1) featuring demo seed mode, search/filter/pagination, projectType + date-range filters, inline notes, stats series charts, audit tab, readonly UI, and Formspree/Resend notify.',
     metrics: [
       'Zero-secret CRM demo',
       'SQLite + Postgres drivers',
@@ -180,7 +180,7 @@ export const caseStudiesEn = [
     architecture: [
       'Dual-driver persistence: zero-config built-in node:sqlite by default, switching to PostgreSQL when DATABASE_URL is set, behind a shared store contract with automatic notes migration.',
       'Multi-token Bearer RBAC (admin, crm, readonly) surfaced via GET /api/v1/me so the React CRM switches status/notes inputs to read-only automatically.',
-      'Operational endpoints: paginated/filtered/searchable lists, PATCH status/notes, GET /api/v1/audit, rate-limited Bearer CSV/JSON export, UTC day/week /stats/series, and Bearer-gated SQLite backup.',
+      'Operational endpoints: paginated/filtered/searchable lists (status, q, projectType, from/to), PATCH status/notes, GET /api/v1/audit, rate-limited Bearer CSV/JSON export, UTC day/week /stats/series, and Bearer-gated SQLite backup.',
       'Optional non-blocking notification dispatcher (notify.js) sends webhook JSON (Formspree) or Resend email on lead.created / quote.patch / lead.patch; /health reports notifyConfigured.',
     ],
     tradeoffs: [
@@ -418,7 +418,7 @@ export const caseStudiesZh = [
     constraint:
       '公开演示可不部署 API；未配置密钥时管理端仍要能完整走查，生产环境则需支持多角色鉴权。',
     delivery:
-      'Fastify REST API（v2.9）配合计算器 CRM（?admin=1），含演示种子模式、搜索/筛选/分页、行内备注、趋势图、审计页、只读角色 UI 与 Formspree/Resend 通知。',
+      'Fastify REST API（v2.10）配合计算器 CRM（?admin=1），含演示种子模式、搜索/筛选/分页、项目类型与日期区间筛选、行内备注、趋势图、审计页、只读角色 UI 与 Formspree/Resend 通知。',
     metrics: [
       '零密钥 CRM 演示',
       'SQLite + Postgres 双驱动',
@@ -428,7 +428,7 @@ export const caseStudiesZh = [
     architecture: [
       '双驱动持久化：默认零配置 Node 22 内置 node:sqlite，配置 DATABASE_URL 时切换 PostgreSQL，共享统一 Store 契约并自动迁移 notes 字段。',
       '多令牌 Bearer RBAC（admin、crm、readonly），通过 GET /api/v1/me 下发权限，React CRM 自动将状态与备注切为只读。',
-      '运营接口涵盖分页/筛选/搜索、PATCH 状态与备注、GET /api/v1/audit、限流 Bearer CSV/JSON 导出、按日/周 /stats/series 与 Bearer 保护的 SQLite 备份。',
+      '运营接口涵盖分页/筛选/搜索（status、q、projectType、from/to）、PATCH 状态与备注、GET /api/v1/audit、限流 Bearer CSV/JSON 导出、按日/周 /stats/series 与 Bearer 保护的 SQLite 备份。',
       '可选非阻塞通知分发器（notify.js）在 lead.created / quote.patch / lead.patch 时推送 Formspree Webhook 或 Resend 邮件，/health 暴露 notifyConfigured。',
     ],
     tradeoffs: [

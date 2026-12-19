@@ -19,8 +19,8 @@ describe('milestones data', () => {
     const text = buildMilestonesSummaryText()
     expect(text).toMatch(/Recent Milestones/)
     expect(text).toContain('Landing v2.2.0')
-    expect(text).toContain('Calculator v2.9.0')
-    expect(text).toContain('Quote API v2.9.0')
+    expect(text).toContain('Calculator v2.10.0')
+    expect(text).toContain('Quote API v2.10.0')
     expect(text).toContain('?section=milestones')
   })
 
