@@ -4,6 +4,17 @@
  */
 export const changelogEntries = [
   {
+    version: '2.3.2',
+    date: '2026-12-19',
+    product: 'landing',
+    titleEn: 'Stack pin: calculator v2.12.1 coverage',
+    titleZh: '版本钉选：计算器 v2.12.1 覆盖率',
+    highlightsEn: [
+      'Calculator v2.12.1 keeps proposal UUID hydrate and restores CI coverage gates',
+    ],
+    highlightsZh: ['计算器 v2.12.1 保持提案 UUID 回填，并恢复 CI 覆盖率门槛'],
+  },
+  {
     version: '2.3.1',
     date: '2026-12-19',
     product: 'landing',

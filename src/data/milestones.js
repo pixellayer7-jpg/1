@@ -8,14 +8,14 @@ export const stackVersions = [
     id: 'landing',
     labelEn: 'Landing',
     labelZh: '主站',
-    version: '2.3.1',
+    version: '2.3.2',
     href: `${GITHUB_PROFILE}/1`,
   },
   {
     id: 'calculator',
     labelEn: 'Calculator',
     labelZh: '计算器',
-    version: '2.12.0',
+    version: '2.12.1',
     href: `${GITHUB_PROFILE}/project-estimator`,
   },
   {
