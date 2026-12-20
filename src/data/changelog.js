@@ -4,6 +4,34 @@
  */
 export const changelogEntries = [
   {
+    version: '2.3.1',
+    date: '2026-12-19',
+    product: 'landing',
+    titleEn: 'Stack pin: proposal live-API hydrate',
+    titleZh: '版本钉选：提案页线上 API 回填',
+    highlightsEn: [
+      'Calculator v2.12.0 loads `?proposal=sow&ref=<uuid>` from estimator-api when VITE_QUOTE_API_URL is set',
+    ],
+    highlightsZh: [
+      '计算器 v2.12.0 在配置 VITE_QUOTE_API_URL 后，可用 `?proposal=sow&ref=<uuid>` 从 estimator-api 回填提案',
+    ],
+  },
+  {
+    version: '2.12.0',
+    date: '2026-12-19',
+    product: 'calculator',
+    titleEn: 'Proposal hydrate by quote UUID',
+    titleZh: '提案页按报价 UUID 回填',
+    highlightsEn: [
+      'With VITE_QUOTE_API_URL, ?proposal=sow&ref=<uuid> GETs the saved quote; share links can carry only the API id',
+      'Live quote badge; falls back to URL/local params if the fetch fails',
+    ],
+    highlightsZh: [
+      '配置 VITE_QUOTE_API_URL 后，?proposal=sow&ref=<uuid> 拉取已保存报价；分享链接可以只带编号',
+      '显示线上报价徽章；请求失败时回退到链接/本地参数',
+    ],
+  },
+  {
     version: '2.3.0',
     date: '2026-12-19',
     product: 'landing',

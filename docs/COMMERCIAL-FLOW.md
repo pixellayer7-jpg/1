@@ -25,6 +25,7 @@ How prospects move from discovery to a signed proposal.
 - **v2.7:** Download JSON/Markdown **engagement record**; CRM **This browser** card; kickoff-complete hands next action to PixelLayer
 - **v2.6:** Typed name to accept; SOW dates + payment method auto-fill; portal **Mark deposit sent** + kickoff checklist (this browser only)
 - **v2.5:** Share the calculator **Open proposal** URL (`?proposal=sow`) — same price/scope in-app, then **Accept** into `?portal=quote`
+- **v2.12:** With `VITE_QUOTE_API_URL`, `?proposal=sow&ref=<uuid>` GETs the saved quote (share links can carry only the ID)
 - Optional client name on the calculator carries into SOW, deposit invoice, and portal
 - Fallback: calculator **SOW draft** Markdown / print HTML, or [SOW template](./SOW-TEMPLATE.md)
 - **Book a call** CTA on landing (set `VITE_BOOKING_URL` or mailto fallback)

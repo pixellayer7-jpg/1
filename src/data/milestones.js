@@ -8,14 +8,14 @@ export const stackVersions = [
     id: 'landing',
     labelEn: 'Landing',
     labelZh: '主站',
-    version: '2.3.0',
+    version: '2.3.1',
     href: `${GITHUB_PROFILE}/1`,
   },
   {
     id: 'calculator',
     labelEn: 'Calculator',
     labelZh: '计算器',
-    version: '2.11.0',
+    version: '2.12.0',
     href: `${GITHUB_PROFILE}/project-estimator`,
   },
   {
@@ -110,7 +110,7 @@ export const milestoneChapters = [
     windowEn: 'Dec 2026',
     windowZh: '2026 年 12 月',
     phase: '04',
-    versions: 'Calc v2.8–v2.11 · API v2.9–v2.11 · Landing v2.2–v2.3',
+    versions: 'Calc v2.8–v2.12 · API v2.9–v2.11 · Landing v2.2–v2.3',
     titleEn: 'Closed the client-delivery and live-API loop',
     titleZh: '闭环客户交付与线上 API 联动',
     challengeEn:
@@ -118,9 +118,9 @@ export const milestoneChapters = [
     challengeZh:
       '客户需要可留存的提案/发票材料，运营需要线索变更提醒，而客户门户此前仅靠 URL 参数回填。',
     shippedEn:
-      'Added one-click PDF-ready proposal & deposit invoice HTML downloads, optional non-blocking Formspree/Resend change notifications (exposed on /health), live-API portal hydration (?portal=quote&ref=<uuid>) with URL fallback, CRM projectType + date-range filters on lists/export, and these deep-linkable case study pages.',
+      'Added one-click PDF-ready proposal & deposit invoice HTML downloads, optional non-blocking Formspree/Resend change notifications (exposed on /health), live-API portal and proposal hydration (?portal=quote&ref=<uuid> / ?proposal=sow&ref=<uuid>) with URL fallback, CRM projectType + date-range filters on lists/export, and these deep-linkable case study pages.',
     shippedZh:
-      '新增一键下载 PDF 就绪提案与定金发票 HTML 证据包、可选非阻塞 Formspree/Resend 变更通知（/health 可见）、支持 URL 回退的线上 API 门户回填（?portal=quote&ref=<uuid>）、CRM 列表/导出的项目类型与日期区间筛选，以及本组可深链案例详情页。',
+      '新增一键下载 PDF 就绪提案与定金发票 HTML 证据包、可选非阻塞 Formspree/Resend 变更通知（/health 可见）、支持 URL 回退的线上 API 门户与提案回填（?portal=quote&ref=<uuid> / ?proposal=sow&ref=<uuid>）、CRM 列表/导出的项目类型与日期区间筛选，以及本组可深链案例详情页。',
     impactEn:
       'Connects every stage of a real client engagement — landing → quote → proposal → notify → live portal → CRM — with verifiable open-source evidence.',
     impactZh:
