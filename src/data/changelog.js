@@ -4,6 +4,19 @@
  */
 export const changelogEntries = [
   {
+    version: '2.3.3',
+    date: '2026-12-20',
+    product: 'landing',
+    titleEn: 'Stack pin: calculator v2.12.2 portal status',
+    titleZh: '版本钉选：计算器 v2.12.2 门户状态',
+    highlightsEn: [
+      'Calculator v2.12.2 drives live portal milestones from estimator-api quote status (sent / accepted / declined)',
+    ],
+    highlightsZh: [
+      '计算器 v2.12.2 让线上门户里程碑跟随 estimator-api 报价状态（已发送 / 已接受 / 已拒绝）',
+    ],
+  },
+  {
     version: '2.3.2',
     date: '2026-12-19',
     product: 'landing',

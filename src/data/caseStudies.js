@@ -113,7 +113,7 @@ export const caseStudiesEn = [
     architecture: [
       'Single quote payload generator (portalFromQuote.js, sowGenerator.js, invoiceGenerator.js) keeps range, 50% deposit, schedule dates, and client name consistent across calculator, proposal, invoice, and portal.',
       'One-click evidence export (proposalPdfEvidence.js) packages print-ready standalone HTML files without relying on popup windows that browsers block.',
-      'Live portal loader (portalLive.js) fetches GET /api/v1/quotes/:id when VITE_QUOTE_API_URL and a UUID ref/load are set, honoring stored min/max and falling back cleanly to URL/local params on failure.',
+      'Live portal loader (portalLive.js) fetches GET /api/v1/quotes/:id when VITE_QUOTE_API_URL and a UUID ref/load are set, honoring stored min/max, mapping quote status onto milestones, and falling back cleanly to URL/local params on failure.',
       'Typed acceptance, deposit-sent marker, and kickoff checklist persist in localStorage and export as a timestamped JSON/Markdown engagement record.',
     ],
     tradeoffs: [
@@ -122,7 +122,7 @@ export const caseStudiesEn = [
       'Added an explicit “Live quote (API)” badge and fallback banner so users immediately know whether numbers came from the database or URL parameters.',
     ],
     verification: [
-      '299 unit/integration tests in project-estimator with CI gates (99% lines / 98% statements / 93% branches / 100% functions).',
+      '346 unit/integration tests in project-estimator with CI gates (99% lines / 98% statements / 93% branches / 100% functions).',
       'Playwright e2e tests covering the full quote → proposal → typed acceptance → CRM path plus axe-core scans on calculator, proposal, portal, and CRM.',
       'Dedicated abort, fallback, stored-range override, and bilingual copy tests for portalLive.js and proposalPdfEvidence.js.',
     ],
@@ -361,7 +361,7 @@ export const caseStudiesZh = [
     architecture: [
       '统一报价生成器（portalFromQuote.js、sowGenerator.js、invoiceGenerator.js）保证区间、50% 定金、排期与客户名在计算器、提案、发票与门户完全一致。',
       '一键证据导出（proposalPdfEvidence.js）直接下载独立可打印 HTML 文件，避免浏览器拦截弹窗。',
-      '线上门户加载器（portalLive.js）在配置 VITE_QUOTE_API_URL 且 URL 含 UUID ref/load 时调用 GET /api/v1/quotes/:id，优先显示存档 min/max，失败自动回退到 URL/本地参数。',
+      '线上门户加载器（portalLive.js）在配置 VITE_QUOTE_API_URL 且 URL 含 UUID ref/load 时调用 GET /api/v1/quotes/:id，优先显示存档 min/max，并把报价状态映射到里程碑，失败自动回退到 URL/本地参数。',
       '键入签署、定金已汇标记与开工清单保存在 localStorage，并可导出带时间戳的 JSON / Markdown 合作记录。',
     ],
     tradeoffs: [
@@ -370,7 +370,7 @@ export const caseStudiesZh = [
       '明确区分「线上报价（API）」徽章与回退提示条，让使用者一眼知道数据来自数据库还是链接参数。',
     ],
     verification: [
-      'project-estimator 共 299 项单元/集成测试，CI 覆盖率门槛为行 99% / 语句 98% / 分支 93% / 函数 100%。',
+      'project-estimator 共 346 项单元/集成测试，CI 覆盖率门槛为行 99% / 语句 98% / 分支 93% / 函数 100%。',
       'Playwright e2e 跑通报价 → 提案 → 键入签署 → CRM 完整链路，并对四个视图执行 axe-core 扫描。',
       '为 portalLive.js 与 proposalPdfEvidence.js 补齐中止请求、失败回退、存档区间覆盖与双语文案测试。',
     ],
