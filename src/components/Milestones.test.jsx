@@ -37,7 +37,7 @@ describe('Milestones', () => {
     expect(
       screen.getByRole('heading', { name: 'Recent milestones narrative' })
     ).toBeInTheDocument()
-    expect(screen.getByText('v2.3.3')).toBeInTheDocument()
+    expect(screen.getByText('v2.3.4')).toBeInTheDocument()
 
     await user.click(
       screen.getByRole('button', { name: 'Copy milestone summary' })

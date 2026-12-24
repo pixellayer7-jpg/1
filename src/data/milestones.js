@@ -8,21 +8,21 @@ export const stackVersions = [
     id: 'landing',
     labelEn: 'Landing',
     labelZh: '主站',
-    version: '2.3.3',
+    version: '2.3.4',
     href: `${GITHUB_PROFILE}/1`,
   },
   {
     id: 'calculator',
     labelEn: 'Calculator',
     labelZh: '计算器',
-    version: '2.12.2',
+    version: '2.13.0',
     href: `${GITHUB_PROFILE}/project-estimator`,
   },
   {
     id: 'api',
     labelEn: 'Quote API',
     labelZh: '报价 API',
-    version: '2.11.0',
+    version: '2.12.0',
     href: `${GITHUB_PROFILE}/estimator-api`,
   },
   {
@@ -110,7 +110,7 @@ export const milestoneChapters = [
     windowEn: 'Dec 2026',
     windowZh: '2026 年 12 月',
     phase: '04',
-    versions: 'Calc v2.8–v2.12 · API v2.9–v2.11 · Landing v2.2–v2.3',
+    versions: 'Calc v2.8–v2.13 · API v2.9–v2.12 · Landing v2.2–v2.3',
     titleEn: 'Closed the client-delivery and live-API loop',
     titleZh: '闭环客户交付与线上 API 联动',
     challengeEn:

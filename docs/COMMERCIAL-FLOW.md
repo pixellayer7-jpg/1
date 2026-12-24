@@ -37,6 +37,7 @@ How prospects move from discovery to a signed proposal.
 - Set `VITE_QUOTE_API_URL` on calculator build + CORS on API
 - Clients get shareable `?load=<uuid>` links
 - **v1.0 API:** `PATCH` quote status; admin panel at `?admin=1` on calculator (Bearer token)
+- **v2.13 calculator / v2.12 API:** Quotes **Details** drawer shows notes, linked leads, and audit events for that quote (`resourceId`)
 
 ## Checklist for you
 

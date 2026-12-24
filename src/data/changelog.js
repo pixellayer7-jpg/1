@@ -4,6 +4,49 @@
  */
 export const changelogEntries = [
   {
+    version: '2.3.4',
+    date: '2026-12-23',
+    product: 'landing',
+    titleEn: 'Stack pin: CRM quote detail drawer',
+    titleZh: '版本钉选：CRM 报价详情抽屉',
+    highlightsEn: [
+      'Calculator v2.13.0 opens a CRM quote drawer with linked leads, notes, and resource-scoped audit events',
+      'Quote API v2.12.0 filters `GET /api/v1/audit` by optional `resourceId`',
+    ],
+    highlightsZh: [
+      '计算器 v2.13.0 打开 CRM 报价抽屉，展示关联线索、备注与该资源的审计事件',
+      '报价 API v2.12.0 支持用可选 `resourceId` 筛选 `GET /api/v1/audit`',
+    ],
+  },
+  {
+    version: '2.13.0',
+    date: '2026-12-23',
+    product: 'calculator',
+    titleEn: 'CRM quote detail drawer',
+    titleZh: 'CRM 报价详情抽屉',
+    highlightsEn: [
+      'Quotes tab Details shows notes, linked leads, and audit events for that quote without leaving the list',
+      'Zero-config `?admin=1` demo stays interview-safe; live audit uses the new resourceId filter',
+    ],
+    highlightsZh: [
+      '报价页详情展示备注、关联线索与该报价审计事件，无需离开列表',
+      '零配置 `?admin=1` 演示仍可面试使用；线上审计走新的 resourceId 筛选',
+    ],
+  },
+  {
+    version: '2.12.0',
+    date: '2026-12-23',
+    product: 'api',
+    titleEn: 'Audit log filter by resource id',
+    titleZh: '审计日志按资源编号筛选',
+    highlightsEn: [
+      'GET /api/v1/audit accepts optional resourceId for a quote, lead, or backup snapshot',
+    ],
+    highlightsZh: [
+      'GET /api/v1/audit 支持按报价、线索或备份快照的 resourceId 筛选',
+    ],
+  },
+  {
     version: '2.3.3',
     date: '2026-12-20',
     product: 'landing',
